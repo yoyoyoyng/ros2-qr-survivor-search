@@ -3,10 +3,15 @@
   <name>qr_survivor_search</name>
   <version>1.0.0</version>
   <description>ROS 2 autonomous robot that detects numbered QR markers, records detection poses, avoids obstacles, and returns to its start pose.</description>
-  <maintainer email="replace-with-your-email@example.com">YOUR NAME</maintainer>
+  <maintainer email="yoyoyoyng@users.noreply.github.com">우제연</maintainer>
   <license>MIT</license>
+
   <buildtool_depend>ament_python</buildtool_depend>
+
   <exec_depend>rclpy</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
   <exec_depend>sensor_msgs</exec_depend>
   <exec_depend>geometry_msgs</exec_depend>
   <exec_depend>nav2_msgs</exec_depend>
@@ -14,8 +19,13 @@
   <exec_depend>cv_bridge</exec_depend>
   <exec_depend>python3-opencv</exec_depend>
   <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-pyzbar</exec_depend>
+
   <test_depend>ament_flake8</test_depend>
   <test_depend>ament_pep257</test_depend>
   <test_depend>python3-pytest</test_depend>
-  <export><build_type>ament_python</build_type></export>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
 </package>

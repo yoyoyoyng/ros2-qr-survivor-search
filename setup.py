@@ -16,9 +16,9 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='YOUR NAME',
-    maintainer_email='replace-with-your-email@example.com',
-    description='QR survivor-search autonomous robot for ROS 2.',
+    maintainer='yoyoyoyng',
+    maintainer_email='yoyoyoyng@users.noreply.github.com',
+    description='ROS 2 QR search robot using a camera, LiDAR, and Nav2.',
     license='MIT',
     entry_points={
         'console_scripts': [

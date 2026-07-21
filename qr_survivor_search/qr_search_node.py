@@ -1,10 +1,5 @@
 #!/usr/bin/env python3
-"""QR survivor-search node.
-
-This module is a post-project refactor of the 2023 competition code. It keeps
-its core mission while separating perception from control so that only one
-control loop publishes manual velocity commands.
-"""
+"""ROS 2 node for the QR search mission."""
 
 from __future__ import annotations
 
@@ -626,9 +621,8 @@ class QrSurvivorSearchNode(Node):
             )
             if self._target_area_ratio >= self._target_close_area_ratio:
                 if abs(steering) < 0.08:
-                    # The target is close and centered. A slow scan turn helps
-                    # reveal a QR face without the impossible pixel test used
-                    # in the competition prototype (error == -1.0).
+                    # The target is close and centered. Turn slowly so that
+                    # another side of the box can enter the camera view.
                     steering = self._target_close_turn_speed
                 return self._make_twist(0.0, steering)
             return self._make_twist(self._approach_linear_speed, steering)
