@@ -23,14 +23,6 @@ QR을 찾은 순간의 로봇 좌표를 저장하며, 네 개를 모두 찾으�
   <img src="docs/media/qr_camera_preview.gif" alt="카메라 QR 인식 미리보기" width="420">
 </a>
 
-## 대회 결과
-
-**2023 한국항공대학교 자율주행 로봇 경진대회 장려상**
-
-<p align="center">
-  <img src="docs/media/award.jpg" alt="2023 자율주행 로봇 경진대회 상장" width="650">
-</p>
-
 ## 프로젝트에서 구현한 내용
 
 - LiDAR 거리값을 이용한 전방 및 좌우 장애물 회피
@@ -180,3 +172,12 @@ QR 위치 메시지 확인 예시:
 ```bash
 ros2 topic echo /qr_point1
 ```
+
+## 대회 결과
+
+**2023 한국항공대학교 자율주행 로봇 경진대회**
+
+<p align="center">
+  <img src="docs/media/award.jpg" alt="2023 자율주행 로봇 경진대회 상장" width="650">
+</p>
+
